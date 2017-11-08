@@ -13,6 +13,12 @@
                         
                         
 			<div class='help_section'>
+                            <p><b>Coinmarketcap.com Data Not Available For An Asset</b><br />
+                                Either the asset has not been added to <a href='https://coinmarketcap.com' target='_blank'>coinmarketcap.com</a> yet, or you need to increase the number of rankings to fetch in config.php in the settings section.</p>
+                        </div>
+                        
+                        
+			<div class='help_section'>
                             <p><b>Installing On Your Website, and Adding Your Own Coins:</b><br />
                                 If you install this application on your own server, you can add / delete / edit the coin list very easily. Instructions can be found in the <a href='README.txt' target='_blank'>README.txt file</a>.</p>
                         </div>
