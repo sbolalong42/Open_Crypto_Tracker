@@ -4,10 +4,10 @@
  */
 	
 
-				$_POST['difficulty'] = str_replace("    ", '', $_POST['difficulty']);
-				$_POST['difficulty'] = str_replace(" ", '', $_POST['difficulty']);
-				$_POST['difficulty'] = str_replace(",", '', $_POST['difficulty']);
+				$_POST['network_measure'] = str_replace("    ", '', $_POST['network_measure']);
+				$_POST['network_measure'] = str_replace(" ", '', $_POST['network_measure']);
+				$_POST['network_measure'] = str_replace(",", '', $_POST['network_measure']);
 
-				$miner_hashrate = ( trim($_POST['your_hashrate']) * trim($_POST['measure']) );
+				$miner_hashrate = ( trim($_POST['your_hashrate']) * trim($_POST['hash_level']) );
 
 ?>
