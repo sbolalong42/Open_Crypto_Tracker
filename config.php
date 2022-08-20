@@ -1,23 +1,9 @@
 <?php
+// DON'T LEAVE ANY WHITESPACE ABOVE THE OPENING PHP TAG!
 
 /*
  * Copyright 2014-2022 GPLv3, Open Crypto Tracker by Mike Kilday: Mike@DragonFrugal.com
  */
-
-//!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-///////////////////////////////////////////////////////////////////////////////////////////////
-// Forbid direct INTERNET access to this file
-if ( isset($_SERVER['REQUEST_METHOD']) && realpath(__FILE__) == realpath($_SERVER['SCRIPT_FILENAME']) ) {
-header('HTTP/1.0 403 Forbidden', TRUE, 403);
-exit;
-}
-$ct_conf = array(); // REQUIRED, DON'T DELETE BY ACCIDENT
-error_reporting(0); // 0 = off, -1 = on
-//apc_clear_cache(); apcu_clear_cache(); opcache_reset();  // DEBUGGING ONLY
-///////////////////////////////////////////////////////////////////////////////////////////////
-//!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-// !!! WHEN RE-CONFIGURING APP, LEAVE THIS CODE ABOVE HERE, DON'T DELETE ABOVE THESE LINES !!!!
-
 
 
 ///////////////////////////////////////////////////////////////////////////////////////////////
@@ -3572,14 +3558,5 @@ $ct_conf['assets'] = array(
 ///////////////////////////////////////////////////////////////////////////////////////////////
 
 
-
-// !!! WHEN RE-CONFIGURING APP, LEAVE THIS CODE BELOW HERE, DON'T DELETE BELOW THESE LINES !!!!
-//!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-///////////////////////////////////////////////////////////////////////////////////////////////
-require_once("app-lib/php/init.php"); // REQUIRED, DON'T DELETE BY ACCIDENT
-///////////////////////////////////////////////////////////////////////////////////////////////
-//!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
 // DON'T LEAVE ANY WHITESPACE AFTER THE CLOSING PHP TAG!
-
 ?>
